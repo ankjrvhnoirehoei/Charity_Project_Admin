@@ -1,0 +1,21 @@
+{
+  "name": "Charity_Project_Admin",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "workspaces": [
+    "packages/server",
+    "packages/client"
+  ],
+  "repository": "https://github.com/ankjrvhnoirehoei/Charity_Project_Admin.git",
+  "author": "ankjrvhnoirehoei <166099409+ankjrvhnoirehoei@users.noreply.github.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "concurrently \"yarn workspace server dev\" \"yarn workspace client dev\"",
+    "build": "yarn workspace server build && yarn workspace client build",
+    "start": "node packages/server/dist/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
